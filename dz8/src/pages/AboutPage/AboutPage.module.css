@@ -1,0 +1,47 @@
+.page {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 32px;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.text {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.stat {
+  padding: 24px;
+  background: #eef2ff;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.number {
+  font-size: 32px;
+  font-weight: 800;
+  color: #4f46e5;
+}
+
+.label {
+  font-size: 14px;
+  color: #666;
+}

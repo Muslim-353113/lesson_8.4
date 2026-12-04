@@ -1,0 +1,35 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6fa;
+}
+
+.main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pathInfo {
+  font-size: 14px;
+  color: #6b6b80;
+  padding: 10px 16px;
+  background: #eef2ff;
+  border-radius: 10px;
+  border-left: 4px solid #6366f1;
+}
+
+.pathInfo code {
+  background: #fff;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  color: #4f46e5;
+  font-weight: 600;
+}

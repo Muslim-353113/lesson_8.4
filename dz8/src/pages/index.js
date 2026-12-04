@@ -1,0 +1,5 @@
+export { default as HomePage } from './HomePage/HomePage.jsx'
+export { default as AboutPage } from './AboutPage/AboutPage.jsx'
+export { default as ServicesPage } from './ServicesPage/ServicesPage.jsx'
+export { default as ContactsPage } from './ContactsPage/ContactsPage.jsx'
+export { default as NotFoundPage } from './NotFoundPage/NotFoundPage.jsx'
